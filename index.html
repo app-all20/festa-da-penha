@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Festa da Penha | Vila Velha ES</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #eef2f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0, 60, 120, 0.65), rgba(0, 60, 120, 0.65)),
+                        url('https://aquinoticias.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-14-at-09.36.41.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 140px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        header p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: auto;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+        }
+
+        nav {
+            background-color: #003c78;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .titulo-secao {
+            text-align: center;
+            color: #003c78;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .sobre {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.03);
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        form button {
+            margin-top: 20px;
+            background-color: #003c78;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        form button:hover {
+            background-color: #0057ad;
+        }
+
+        .mensagem {
+            margin-top: 15px;
+            color: green;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #003c78;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 100px 20px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            header p {
+                font-size: 17px;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            .titulo-secao {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Festa da Penha</h1>
+        <p>Tradição, fé, cultura e turismo em Vila Velha - Espírito Santo</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2 class="titulo-secao">Sobre a Festa da Penha</h2>
+        <div class="sobre">
+            <p>
+                A Festa da Penha, realizada em Vila Velha, no Espírito Santo, é uma das manifestações
+                religiosas e culturais mais importantes do Brasil. O evento reúne milhares de fiéis,
+                turistas, comerciantes, grupos culturais e moradores da região, fortalecendo a tradição,
+                a fé e a valorização da cultura capixaba.
+            </p>
+            <br>
+            <p>
+                Esta plataforma foi criada com o objetivo de divulgar informações sobre a Festa da Penha,
+                facilitando o acesso de visitantes, turistas e moradores à programação, cultura,
+                turismo e tradições relacionadas ao evento.
+            </p>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2 class="titulo-secao">Galeria</h2>
+
+        <div class="galeria">
+            <img src="https://revistaviverbrasil.com.br/wp-content/uploads/2026/03/credito-fernando-madeira-3-1320x660.jpeg" alt="Santa" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://www.portal27.com.br/wp-content/uploads/2025/04/Festa-da-Penha.jpg" alt="Multidão" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeI_I_W6eUC-AzQykqYPecIy0Kx4az1M4vEA&s" alt="Festa da Penha" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://festadapenhaoficial.com.br/wp-content/uploads/2026/04/BUBU_07-04_47-scaled.jpg" alt="Devota" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://riomemorias.com.br/wp-content/uploads/2024/11/Marc-Ferrez.-Igreja-da-Penha-em-dia-de-Festa-1912.-Colecao-Gilberto-Ferrez.-Brasiliana-Fotografica-1024x769.jpg" alt="Festa da Penha antigamente" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://i0.wp.com/onibusetransporte.com/wp-content/uploads/2024/03/vila-velha_convento_2_tadeu-bianconi-scaled-1.jpg?fit=2560%2C1812&ssl=1" alt="Convento da Penha" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/BLIU2IUICNDP7O5VBVUHSO6NTY.jpeg?auth=912e8a75ed2207cd651af149566838ec033f689d9f684af1a108ef098cb128bd&width=1320&height=768" alt="Festa da Penha esporte" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80';">
+
+            <img src="https://www.aves.org.br/wp-content/uploads/2026/04/Nossa-Senhora-da-Penha.jpeg" alt="Nossa Senhora da Penha" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80';">
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2 class="titulo-secao">Contato</h2>
+
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+            <label for="tipo">Tipo de participação:</label>
+            <select id="tipo" required>
+                <option value="">Selecione uma opção</option>
+                <option value="visitante">Visitante</option>
+                <option value="comerciante">Comerciante local</option>
+                <option value="artesao">Artesão</option>
+                <option value="voluntario">Voluntário</option>
+                <option value="grupo-cultural">Grupo cultural</option>
+            </select>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem ou sugestão"></textarea>
+
+            <button type="submit">Enviar</button>
+
+            <p class="mensagem" id="mensagemSucesso"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>Festa da Penha | Vila Velha - ES</p>
+        <p>Portal informativo sobre cultura, turismo e tradição capixaba</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById('formContato');
+        const mensagemSucesso = document.getElementById('mensagemSucesso');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById('nome').value;
+
+            mensagemSucesso.textContent = 'Obrigado, ' + nome + '! Sua mensagem foi enviada com sucesso.';
+
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
